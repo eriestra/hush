@@ -2,6 +2,8 @@
 
 **This is the last “Ad” you will see.**
 
+[Watch both reels with sound](https://eriestra.github.io/hush/#reel) · [Download the kit](https://eriestra.github.io/hush/Hush-Kit-01.zip)
+
 ![Hush model kit box. A blue robot chases a red ad ticket while a mint dragon and a rubber duck look on.](art/box.png)
 
 YAP! sells canned noise. Our robot thinks it’s a snack. The dragon prefers it toasted. The duck has a plan of its own.
