@@ -78,6 +78,11 @@ details li{padding:2px}
 .kit-copy li{position:relative;padding:5px 0 5px 22px;font-size:16px;line-height:1.4}
 .kit-copy li:before{content:"";width:9px;height:9px;position:absolute;left:0;top:12px;background:var(--rose)}
 .kit-copy .small{font-size:11px;letter-spacing:.04em}
+#demo video{display:block;width:100%;height:auto;background:#080e23;border:2px solid var(--ink);border-radius:9px;box-shadow:0 4px var(--ink)}
+#demo figcaption{margin-top:18px;line-height:1.5;font-size:14px;font-weight:650}
+#demo .go:before{display:none}
+#demo .actions{gap:18px}
+#demo .actions .go{font-size:15px;padding:13px 17px}
 footer{padding:24px 0 36px;border-top:2px solid;gap:24px}
 footer p{max-width:56ch;text-align:right;font-size:13px;line-height:1.5}
 footer .mark{font-size:34px}
