@@ -1,8 +1,10 @@
-# Hush · Kit 01
+# Hush · Vibe Kit 01
 
 **This is the last “Ad” you will see.**
 
-[Watch both reels with sound](https://eriestra.github.io/hush/#reel) · [Download the kit](https://eriestra.github.io/hush/Hush-Kit-01.zip)
+[Watch the reel](https://eriestra.github.io/hush/#reel) · [See one assembled player](https://eriestra.github.io/hush/#demo) · [Download the kit](https://eriestra.github.io/hush/Hush-Kit-01.zip)
+
+Hush is a model kit for vibe coding your own ad-blocking browser extension. You get the [blueprint](skills/build-hush/BLUEPRINT.md), the parts and the instructions. You decide what to build.
 
 ![Hush model kit box. A blue robot chases a red ad ticket while a mint dragon and a rubber duck look on.](art/box.png)
 
@@ -16,11 +18,12 @@ YAP! sells canned noise. Our robot thinks it’s a snack. The dragon prefers it 
 
 Remember opening a model airplane kit? Everything you needed was in the box except the airplane. This one has the little parts, the illustration, the manual and a first flight you can watch. You supply the coding tool.
 
-1. Download and unpack the kit. Keep the folders together.
-2. Open the folder in your coding tool and paste the [first prompt](PROMPTS.md#first-build). Tools that support skills can use [build-hush](skills/build-hush/SKILL.md) with its assets.
-3. Press **Play sample** in your new player. Once Ad Chomper works, try **Auto** with a 6, 20 or 48 second sample.
+1. Download the ZIP, unpack it and open the folder in your coding tool.
+2. Choose the [extension prompt](PROMPTS.md#build-your-extension) to try blocking the fictional ad on a local test page, or the [player prompt](PROMPTS.md#first-build) to try the animation first. Tools that support skills can use [build-hush](skills/build-hush/SKILL.md).
+3. Compare what happens when the ad is blocked, skipped or allowed to play. The main video always gets priority. Try **Auto** with a 6, 20 or 48 second sample.
+4. [Make ending 12](PROMPTS.md#make-a-model-of-my-own). The duck welcomes competition.
 
-The box contains finished artwork, animation frames, sounds, videos and written directions. You build the working player in a separate folder. There’s no extension to install.
+The box contains artwork, animation frames, sounds, videos and written directions. Your coding tool creates the source in a separate folder. The kit includes no extension, installer or application source.
 
 ## Eleven ways to go
 
@@ -42,11 +45,11 @@ Each link opens a three-second MP4 with its own sound effect.
 
 ## In the box
 
-- [Illustrated assembly guide](ASSEMBLY.md) and [prompts for your coding tool](PROMPTS.md)
+- [Extension blueprint](skills/build-hush/BLUEPRINT.md), [illustrated assembly guide](ASSEMBLY.md) and [prompts for your coding tool](PROMPTS.md)
 - [22 transparent sprite sheets](skills/build-hush/assets/sprites), [11 sound effects](skills/build-hush/assets/sound) and a [frame chart](skills/build-hush/FRAMES.md)
 - The silent [YAP! sample](skills/build-hush/assets/YAP.mp4), [ticket](skills/build-hush/assets/ticket.png) and [star field](skills/build-hush/assets/sky.png)
 - [Box cover](art/box.png) and [exploded view](art/assembly.png)
 
-The videos show a fictional commercial. The opening line is a joke. The kit demonstrates a player you control and makes no promises about ads on other services.
+The reels show the fictional ad playing in miniature. The blueprint also covers a separate test where the browser blocks the request before the ad loads. The opening line is a joke. Results on other services depend on their players and rules.
 
 **Gone is fun!**

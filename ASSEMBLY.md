@@ -4,7 +4,7 @@
 
 ## 01 · Lay out the parts
 
-You need a browser, a coding tool that can read local files and an empty folder for your build. The [first prompt](PROMPTS.md#first-build) tells the tool what to make. Leave the kit intact so you can start again or try a different idea.
+You need a browser, a coding tool that can read local files and an empty folder for your build. The [extension blueprint](skills/build-hush/BLUEPRINT.md) covers the browser and blocking rules. This page covers the artwork and timing. To start with the animation alone, use the [player prompt](PROMPTS.md#first-build).
 
 For a fast first build, start with [Ad Chomper](media/endings/01-chomp.mp4). The background stays still, the robot taps a foot, the ticket disappears into its mouth and a heart floats up.
 
@@ -32,6 +32,8 @@ For sound, start [chomp.wav](skills/build-hush/assets/sound/chomp.wav) on the fi
 Start the fictional spot full-size, shrink it into the ticket window over about a third of a second and let it run muted at up to 16×. Use its actual end or the chosen sample cut to start the ending. The full 48-second spot takes around three seconds at 16×.
 
 In the reel, YAP! follows the action. The reusable sheets switch to a red ticket as the ending begins. This gives every build the same timing without capturing a video frame.
+
+When a browser rule blocks a request, there’s no picture to shrink. Use the red ticket immediately. If a Skip control is available, let the program resume as soon as it works. The character can finish over the moving picture. Give the viewer a way to turn the animation off.
 
 ## 05 · Add the other ten
 

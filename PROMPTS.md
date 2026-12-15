@@ -2,9 +2,21 @@
 
 Open the unpacked kit in your coding tool. Paste one prompt at a time. The tool needs access to the assets folder as well as the instructions.
 
+## Build your extension
+
+> Help me vibe code my own ad-blocking browser extension. Read skills/build-hush/BLUEPRINT.md, skills/build-hush/FRAMES.md and ASSEMBLY.md. Create a new sibling project for the implementation. Start with a local test page, a short moving program with a visible clock, and a separate slot for the included YAP! ad. Build a Chrome Manifest V3 extension with an on/off switch, an ending picker and a local preview. Give the browser one narrow rule for that slot’s exact media request. Keep the rule off initially. Show me the permissions and what each one does. Test both settings in a temporary profile. Verify the request at the browser and server, verify the program clock keeps moving, and let the robot eat the red ticket once. A blocked request has no video to play. Keep the kit intact and give me my own source folder, a working demonstration and the measured results.
+
+## Give the player priority
+
+> Add a second test mode in which the player receives the YAP! spot and offers Skip partway through. Shrink the picture, use Skip as soon as it’s enabled and let the ending finish over the moving program. Keep a visible manual control if Skip fails. Record the time between the Skip cue and resumed program motion. Show separate results for blocked, skipped, played through and unavailable. Verify that a shared program timeline never jumps, a missing file never counts as a successful block and the player works with animations off.
+
+## Adapt the design
+
+> Help me adapt my project to a site or player I choose. Inspect its documented controls, permission needs and rules. Identify which content can be distinguished reliably and show how to allow it again. Keep the scope to the chosen site. If a program and ad share a stream, leave the stream intact. Test ordinary playback, controls, navigation, captions and undo. Summarize what works, what is uncertain and what stayed untouched.
+
 ## First build
 
-> Build me a small offline browser demo called Hush. Read ASSEMBLY.md and skills/build-hush/FRAMES.md in this kit. Work in a new sibling folder and keep the kit unchanged. Use only the supplied artwork, sounds and fictional YAP! commercial. Start with Ad Chomper on the star field. Give me Play sample, Stop and Replay. Play the sample muted, shrink it into the little ticket window and run it at up to 16×. At the end, swap the live picture for the supplied ending animation exactly once. The ticket is already drawn into the ending. Make the optional sound opt-in, support reduced motion, and keep the picture crisp on a small screen. Run it, test it and give me a working private preview. Keep the demo self-contained. Leave browser extensions, outside services and publishing out of this build.
+> Build me a small offline browser demo called Hush. Read ASSEMBLY.md and skills/build-hush/FRAMES.md in this kit. Work in a new sibling folder and keep the kit unchanged. Use the supplied artwork, sounds and fictional YAP! commercial. Start with Ad Chomper on the star field. Give me Play sample, Stop and Replay. Play the sample muted, shrink it into the little ticket window and run it at up to 16×. At the end, swap the live picture for the supplied ending animation exactly once. The ticket is already drawn into the ending. Make the optional sound opt-in, support reduced motion, and keep the picture crisp on a small screen. Run it, test it and give me a working local preview. Keep the player self-contained.
 
 ## Fill the arcade
 
